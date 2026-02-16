@@ -1,0 +1,1864 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Munshi Abdur Rahim Foundation</title>
+
+  <!-- Optional font: comment out if your project already loads fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="project-showcase.css">
+  <link rel="stylesheet" href="project-details.css">
+  <link rel="stylesheet" href="transparency.css">
+  <link rel="stylesheet" href="about.css">
+  <link rel="stylesheet" href="testimonials.css">
+  <link rel="stylesheet" href="faq.css">
+  <link rel="stylesheet" href="footer.css">
+</head>
+
+<body>
+  <div class="min-h-screen">
+    <!-- NAVBAR -->
+    <nav id="navbar" class="navbar navbar--top">
+      <div class="section-container">
+        <div class="nav-row">
+          <!-- Logo -->
+          <a class="logo" href="#/">
+            <div class="logo-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" class="logo-icon" stroke="currentColor" stroke-width="2">
+                <path d="M12 3L4 9v12h16V9l-8-6z"></path>
+                <path d="M12 3v6"></path>
+                <path d="M9 21v-6h6v6"></path>
+              </svg>
+            </div>
+            <div class="logo-text">
+              <p class="logo-title">Munshi Abdur Rahim</p>
+              <p class="logo-subtitle">Foundation</p>
+            </div>
+          </a>
+
+          <!-- Desktop Navigation -->
+          <div class="nav-links" id="desktopNav">
+            <a class="nav-link" data-href="#hero" href="#hero">Home</a>
+            <a class="nav-link" data-href="#project-plans" href="#project-plans">Projects</a>
+            <a class="nav-link" data-href="#project-details" href="#project-details">Mosque Details</a>
+            <a class="nav-link" data-href="#transparency" href="#transparency">Transparency</a>
+            <a class="nav-link" data-href="#about" href="#about">About</a>
+            <a class="nav-link" data-href="#testimonials" href="#testimonials">Reviews</a>
+            <a class="nav-link" data-href="#faq" href="#faq">FAQ</a>
+          </div>
+
+          <!-- CTA Buttons -->
+          <div class="nav-cta">
+            <a class="phone-link" href="tel:+447529699724">
+              <span class="icon icon-16" aria-hidden="true">
+                <!-- Phone icon -->
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.12.86.33 1.7.62 2.5a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.58-1.14a2 2 0 0 1 2.11-.45c.8.29 1.64.5 2.5.62A2 2 0 0 1 22 16.92z">
+                  </path>
+                </svg>
+              </span>
+              <span>+44 7529 699724</span>
+            </a>
+
+            <a class="btn-primary-pill"
+              href="https://www.justgiving.com/crowdfunding/abdul-hakim-1?utm_medium=CF&utm_source=CL"
+              target="_blank">Donate Now</a>
+
+            <button id="openMenuBtn" class="menu-btn" type="button" aria-label="Open menu">
+              <span class="icon icon-24" aria-hidden="true">
+                <!-- Menu icon -->
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                  <path d="M4 6h16"></path>
+                  <path d="M4 12h16"></path>
+                  <path d="M4 18h16"></path>
+                </svg>
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenuRoot" class="mobile-menu-root" aria-hidden="true">
+      <div id="mobileMenuOverlay" class="mobile-overlay"></div>
+
+      <aside id="mobileMenuPanel" class="mobile-panel" role="dialog" aria-modal="true" aria-label="Mobile menu">
+        <div class="mobile-panel-inner">
+          <div class="mobile-panel-header">
+            <p class="mobile-title">Menu</p>
+            <button id="closeMenuBtn" class="icon-btn" type="button" aria-label="Close menu">
+              <span class="icon icon-24" aria-hidden="true">
+                <!-- X icon -->
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                  <path d="M18 6L6 18"></path>
+                  <path d="M6 6l12 12"></path>
+                </svg>
+              </span>
+            </button>
+          </div>
+
+          <div class="mobile-links" id="mobileNav">
+            <a class="nav-link" data-href="#hero" href="#hero">Home</a>
+            <a class="nav-link" data-href="#project-plans" href="#project-plans">Projects</a>
+            <a class="nav-link" data-href="#project-details" href="#project-details">Mosque Details</a>
+            <a class="nav-link" data-href="#transparency" href="#transparency">Transparency</a>
+            <a class="nav-link" data-href="#about" href="#about">About</a>
+            <a class="nav-link" data-href="#testimonials" href="#testimonials">Reviews</a>
+            <a class="nav-link" data-href="#faq" href="#faq">FAQ</a>
+          </div>
+
+          <div class="mobile-footer">
+            <a class="btn-hero full"
+              href="https://www.justgiving.com/crowdfunding/abdul-hakim-1?utm_medium=CF&utm_source=CL"
+              target="_blank">Donate Now</a>
+            <a class="mobile-phone" href="tel:+447529699724">
+              <span class="icon icon-16" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.12.86.33 1.7.62 2.5a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.58-1.14a2 2 0 0 1 2.11-.45c.8.29 1.64.5 2.5.62A2 2 0 0 1 22 16.92z">
+                  </path>
+                </svg>
+              </span>
+              <span>+44 7529 699724</span>
+            </a>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <!-- Background -->
+      <div class="hero-bg">
+        <div class="hero-slide is-active">
+          <img class="hero-img ken-burns" src="assets/hero-img-1.png" alt="Beautiful mosque at dawn" />
+        </div>
+        <div class="hero-slide">
+          <img class="hero-img ken-burns" src="assets/hero-img-2.png" alt="Beautiful mosque at dawn" />
+        </div>
+
+        <!-- Gradient overlays -->
+        <div class="hero-overlay hero-overlay-r"></div>
+        <div class="hero-overlay hero-overlay-b"></div>
+      </div>
+
+      <!-- Content -->
+      <div class="section-container hero-content">
+        <div class="hero-max">
+          <!-- Trust badges -->
+          <div class="reveal" data-delay="200">
+            <div class="badge-row">
+              <div class="trust-badge">
+                <span class="icon icon-16" aria-hidden="true">
+                  <!-- Shield -->
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  </svg>
+                </span>
+                <span>UK Registered Charity</span>
+              </div>
+              <div class="trust-badge">
+                <span class="icon icon-16 success" aria-hidden="true">
+                  <!-- Heart -->
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path
+                      d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z">
+                    </path>
+                  </svg>
+                </span>
+                <span>Sadaqah Jariyah</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Headline -->
+          <h1 class="hero-title reveal" data-delay="300">
+            Build a Masjid.<br />
+            <span class="text-gradient">Share the reward</span><br />
+            for generations.
+          </h1>
+
+          <!-- Subheadline -->
+          <div class="hero-copy reveal" data-delay="500">
+            <p class="hero-lead">
+              The Munshi Abdur Rahim Foundation is raising <strong>£100,000</strong> to build
+              <strong>Daar Al Maqam Jame Masjid</strong> in
+              Hanifgram (Hanigram), Koshkonokpur, Zakiganj Upazila, Sylhet, Bangladesh, a sanctuary where thousands will
+              pray, learn, and
+              find peace for generations to come.
+            </p>
+            <p class="hero-sub">
+              When you contribute to building a mosque, every prayer offered within its walls
+              earns you reward. This is the essence of Sadaqah Jariyah, ongoing charity that
+              continues to benefit you even after you have passed.
+            </p>
+          </div>
+
+          <!-- Stats -->
+          <div class="stats reveal" data-delay="600">
+            <div class="stat">
+              <p class="stat-value primary">£0.00</p>
+              <p class="stat-label">raised so far</p>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+              <p class="stat-value">00</p>
+              <p class="stat-label">generous donors</p>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+              <p class="stat-value success">0%</p>
+              <p class="stat-label">of goal reached</p>
+            </div>
+          </div>
+
+          <!-- CTAs -->
+          <div class="cta-row reveal" data-delay="700">
+            <a class="btn-hero pulse"
+              href="https://www.justgiving.com/crowdfunding/abdul-hakim-1?utm_medium=CF&utm_source=CL" target="_blank">
+              Donate Now: Every Pound Counts
+              <span class="icon icon-20" aria-hidden="true">
+                <!-- ChevronRight -->
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M9 18l6-6-6-6"></path>
+                </svg>
+              </span>
+            </a>
+            <a class="btn-outline-pill" href="#project-details">See the Vision</a>
+          </div>
+
+          <!-- Trust strip -->
+          <div class="trust-strip reveal" data-delay="800">
+            <div class="trust-item">
+              <span class="icon icon-16" aria-hidden="true">
+                <!-- User -->
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+              </span>
+              <span>Trustee: <strong>Abdul Hakim</strong></span>
+            </div>
+
+            <div class="trust-item">
+              <span class="icon icon-16" aria-hidden="true">
+                <!-- MapPin -->
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </span>
+              <span>125 Whitechapel Road, London E1 1DT</span>
+            </div>
+
+            <div class="trust-item">
+              <span class="icon icon-16" aria-hidden="true">
+                <!-- Shield -->
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+              </span>
+              <span>JustGiving Protected</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="scroll-indicator reveal" data-delay="1500">
+        <div class="scroll-inner">
+          <span class="scroll-text">Scroll to explore</span>
+          <span class="icon icon-16" aria-hidden="true">
+            <!-- ArrowDown -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M12 5v14"></path>
+              <path d="M19 12l-7 7-7-7"></path>
+            </svg>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECT PLANS / PROJECTS SHOWCASE -->
+    <section class="section-padding projects-showcase" id="project-plans">
+      <div class="section-container">
+
+        <!-- Header -->
+        <div class="showcase-header reveal" data-delay="0">
+          <p class="showcase-kicker">FOUR PROJECTS, ONE PURPOSE</p>
+
+          <h2 class="showcase-title">
+            Choose Where Your Charity <br />
+            <span class="text-gradient">Builds a Lasting Legacy</span>
+          </h2>
+
+          <p class="showcase-sub text-muted-foreground">
+            All projects are based in Hanifgram (Hanigram), Koshkonokpur, Zakiganj Upazila, Sylhet District, Bangladesh.
+            Your support helps establish worship, learning, and care that can benefit a community for years to come,
+            insha’Allah.
+          </p>
+        </div>
+
+        <!-- Featured: Mosque -->
+        <div class="showcase-featured reveal" data-delay="140">
+          <div class="project-card showcase-card hover-lift">
+            <div class="showcase-grid">
+
+              <!-- Image -->
+              <div class="showcase-image">
+                <img src="assets/donation-card-img.png" alt="Daar Al Maqam Jame Masjid" class="showcase-img" />
+
+                <!-- Progress overlay -->
+                <div class="showcase-progress-overlay">
+                  <div class="showcase-progress-top">
+                    <div>
+                      <p class="showcase-raised">£0.00</p>
+                      <p class="showcase-raised-sub">raised of £100,000</p>
+                    </div>
+                    <p class="showcase-percent">0%</p>
+                  </div>
+
+                  <div class="progress-container progress-dark">
+                    <div class="progress-fill" data-progress="0"></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Content -->
+              <div class="showcase-body">
+                <div class="trust-badge w-fit">
+                  <span class="icon icon-16" aria-hidden="true">
+                    <!-- Building2 -->
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round">
+                      <path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18"></path>
+                      <path d="M6 12h14"></path>
+                      <path d="M10 6h4"></path>
+                      <path d="M10 10h4"></path>
+                      <path d="M10 14h4"></path>
+                      <path d="M10 18h4"></path>
+                    </svg>
+                  </span>
+                  Primary Project: Under Construction
+                </div>
+
+                <h3 class="showcase-project-title">Daar Al Maqam Jame Masjid</h3>
+                <p class="showcase-project-subtitle text-primary">A House of Worship for Generations</p>
+
+                <p class="text-muted-foreground showcase-paragraph">
+                  We are raising £100,000 to build Daar Al Maqam Jame Masjid in Hanifgram (Hanigram), Koshkonokpur,
+                  Zakiganj Upazila,
+                  Sylhet District. This is a very rural area where many families do not have a proper place for prayer,
+                  learning,
+                  or community gathering.
+                </p>
+
+                <p class="text-muted-foreground showcase-paragraph">
+                  Uthman ibn Affan reported: The Messenger of Allah, peace and blessings be upon him, said, “Whoever
+                  builds a mosque for Allah, Allah will build for him a house like it in Paradise.”
+                  [Source: Ṣaḥīḥ
+                  al-Bukhārī 450, Ṣaḥīḥ Muslim 533].
+                </p>
+
+                <p class="text-muted-foreground showcase-paragraph">
+                  With capacity for 400 plus worshippers, the masjid will include
+                  prayer space,
+                  wudu facilities, and areas that support learning and community needs, insha’Allah.
+                </p>
+
+                <!-- Stats -->
+                <div class="showcase-stats">
+                  <div class="showcase-stat">
+                    <span class="icon icon-16 text-primary" aria-hidden="true">
+                      <!-- Users -->
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="9" cy="7" r="4"></circle>
+                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                      </svg>
+                    </span>
+                    <span>400 plus capacity</span>
+                  </div>
+
+                  <div class="showcase-stat">
+                    <span class="icon icon-16 text-primary" aria-hidden="true">
+                      <!-- MapPin -->
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"></path>
+                        <circle cx="12" cy="10" r="3"></circle>
+                      </svg>
+                    </span>
+                    <span>Zakiganj, Sylhet, Bangladesh</span>
+                  </div>
+
+                  <div class="showcase-stat">
+                    <span class="icon icon-16 text-primary" aria-hidden="true">
+                      <!-- Target -->
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <circle cx="12" cy="12" r="6"></circle>
+                        <circle cx="12" cy="12" r="2"></circle>
+                      </svg>
+                    </span>
+                    <span>Expected completion 2026</span>
+                  </div>
+                </div>
+
+                <!-- Actions -->
+                <div class="showcase-actions">
+                  <a class="btn-primary-pill showcase-donate"
+                    href="https://www.justgiving.com/crowdfunding/abdul-hakim-1?utm_medium=CF&utm_source=CL"
+                    target="_blank">
+                    Donate to This Project
+                    <span class="icon icon-16" aria-hidden="true">
+                      <!-- ArrowRight -->
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M5 12h14"></path>
+                        <path d="M13 5l7 7-7 7"></path>
+                      </svg>
+                    </span>
+                  </a>
+
+                  <a class="btn-secondary-pill" href="#project-details">Learn More</a>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+
+
+        <!-- Secondary projects -->
+        <div class="showcase-secondary-grid">
+
+          <!-- Library -->
+          <div class="reveal" data-delay="0">
+            <div class="project-card hover-lift">
+              <div class="secondary-image">
+                <img src="assets/library.jpg" alt="Daar Al Maqam Library" class="secondary-img" />
+              </div>
+
+              <div class="secondary-body">
+                <div class="trust-badge w-fit">
+                  <span class="icon icon-16" aria-hidden="true">
+                    <!-- BookOpen -->
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round">
+                      <path d="M2 4v16"></path>
+                      <path d="M22 4v16"></path>
+                      <path d="M4 6h7a3 3 0 0 1 3 3v13"></path>
+                      <path d="M20 6h-7a3 3 0 0 0-3 3"></path>
+                    </svg>
+                  </span>
+                  Proposed project: Sadaqah Jariyah
+                </div>
+
+                <h3 class="secondary-title">Daar Al Maqam Library</h3>
+                <p class="secondary-subtitle text-primary">Preserving knowledge for the community</p>
+
+                <p class="text-muted-foreground secondary-text">
+                  The Prophet ﷺ said: "When a man dies, his deeds come to an end except for three things: Sadaqah
+                  Jariyah (ceaseless
+                  charity); a knowledge which is beneficial, or a virtuous descendant who prays for him (for the
+                  deceased)." [Riyad as-Salihin 1383].
+                </p>
+                <p class="text-muted-foreground secondary-text">
+                  A library can be both: knowledge that keeps benefiting people for years.
+                </p>
+
+                <p class="text-muted-foreground secondary-text">
+                  This proposed library will house Islamic texts and learning resources, giving children and adults
+                  access to
+                  education they may not otherwise have.
+                </p>
+
+                <a class="btn-secondary-pill w-fit-inline" href="#/library">
+                  Learn More
+                  <span class="icon icon-16" aria-hidden="true">
+                    <!-- ArrowRight -->
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round">
+                      <path d="M5 12h14"></path>
+                      <path d="M13 5l7 7-7 7"></path>
+                    </svg>
+                  </span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Orphan shelter -->
+          <div class="reveal" data-delay="90">
+            <div class="project-card hover-lift">
+              <div class="secondary-image">
+                <img src="assets/orphanage.jpg" alt="Daar Al Maqam Orphan Shelter" class="secondary-img" />
+              </div>
+
+              <div class="secondary-body">
+                <div class="trust-badge w-fit badge-success">
+                  <span class="icon icon-16" aria-hidden="true">
+                    <!-- Heart -->
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round">
+                      <path
+                        d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z">
+                      </path>
+                    </svg>
+                  </span>
+                  Proposed project: Zakat Eligible
+                </div>
+
+                <h3 class="secondary-title">Daar Al Maqam Orphan Shelter</h3>
+                <p class="secondary-subtitle text-primary">Safe care for those who need it most</p>
+
+                <p class="text-muted-foreground secondary-text">
+                  The Prophet ﷺ said: "I and the sponsor of an orphan will be in Paradise like these two, and he pointed
+                  with his two fingers, meaning: the index and middle finger" [Sahih Al-Tirmidhi – 1918].
+                </p>
+                <p class="text-muted-foreground secondary-text">
+                  In more than ten authenticated hadiths, our noble Prophet emphasized the virtue of caring for orphans
+                  and the esteemed status of those who sponsor them.
+                </p>
+
+                <p class="text-muted-foreground secondary-text">
+                  This proposed shelter aims to provide safe accommodation, education, and dignified support for
+                  orphaned children,
+                  so they can grow with stability and hope, insha’Allah.
+                </p>
+
+                <a class="btn-secondary-pill w-fit-inline" href="#/orphan-shelter">
+                  Learn More
+                  <span class="icon icon-16" aria-hidden="true">
+                    <!-- ArrowRight -->
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round">
+                      <path d="M5 12h14"></path>
+                      <path d="M13 5l7 7-7 7"></path>
+                    </svg>
+                  </span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quranic Learning center -->
+          <div class="reveal" data-delay="90">
+            <div class="project-card hover-lift">
+              <div class="secondary-image">
+                <img src="assets/quranic_school.jpg" alt="Daar Al Maqam Qur’anic School" class="secondary-img" />
+              </div>
+
+              <div class="secondary-body">
+                <div class="trust-badge w-fit">
+                  <span class="icon icon-16" aria-hidden="true">
+                    <!-- BookOpen (reused icon style) -->
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round">
+                      <path d="M2 4v16"></path>
+                      <path d="M22 4v16"></path>
+                      <path d="M4 6h7a3 3 0 0 1 3 3v13"></path>
+                      <path d="M20 6h-7a3 3 0 0 0-3 3"></path>
+                    </svg>
+                  </span>
+                  Proposed project: Sadaqah Jariyah
+                </div>
+
+                <h3 class="secondary-title">Daar Al Maqam Qur’anic School</h3>
+                <p class="secondary-subtitle text-primary">Structured Qur’an and Islamic learning for children and youth
+                </p>
+
+                <p class="text-muted-foreground secondary-text">
+                  The Prophet (ﷺ) said, "The best among you (Muslims) are those who learn the Qur'an and teach it." [
+                  Sahih al-Bukhari 5027]
+
+                </p>
+                <p class="text-muted-foreground secondary-text">
+                  A school is how that blessing becomes constant in a village.
+                </p>
+
+                <p class="text-muted-foreground secondary-text">
+                  This proposed school aims to provide structured Qur’anic and Islamic education so the next generation
+                  grows with
+                  knowledge, discipline, and strong character, insha’Allah.
+                </p>
+
+                <a class="btn-secondary-pill w-fit-inline" href="#/quranic-school">
+                  Learn More
+                  <span class="icon icon-16" aria-hidden="true">
+                    <!-- ArrowRight -->
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round">
+                      <path d="M5 12h14"></path>
+                      <path d="M13 5l7 7-7 7"></path>
+                    </svg>
+                  </span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- MOSQUE PROJECT DETAILS -->
+    <section class="section-padding project-details" id="project-details">
+      <div class="section-container">
+
+        <!-- Header -->
+        <div class="pd-header reveal" data-delay="0">
+          <p class="pd-kicker">MOSQUE PROJECT DETAILS</p>
+
+          <h2 class="pd-title">
+            See What We Are Building <br />
+            <span class="text-gradient">Through the Proposed 3D Design</span>
+          </h2>
+
+          <p class="pd-sub text-muted-foreground">
+            Below is the proposed 3D concept for Daar Al Maqam Jame Masjid in Hanifgram (Hanigram), Koshkonokpur,
+            Zakiganj Upazila, Sylhet District, Bangladesh. This fundraiser is for the mosque build only.
+          </p>
+        </div>
+
+        <!-- Unified modern layout card -->
+        <div class="pd-shell project-card reveal" data-delay="120">
+          <div class="pd-shell-grid">
+
+            <!-- Left: Copy -->
+            <div class="pd-shell-copy">
+              <div class="trust-badge w-fit">
+                <span class="icon icon-16" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18"></path>
+                    <path d="M6 12h14"></path>
+                    <path d="M10 6h4"></path>
+                    <path d="M10 10h4"></path>
+                    <path d="M10 14h4"></path>
+                    <path d="M10 18h4"></path>
+                  </svg>
+                </span>
+                Project Details
+              </div>
+
+              <h3 class="pd-card-title">Daar Al Maqam Jame Masjid</h3>
+              <p class="pd-card-sub text-primary">A dedicated place for salah, learning, and community</p>
+
+              <p class="text-muted-foreground pd-text">
+                This is a rural area where many families do not have a proper place for prayer, Islamic learning,
+                or community gathering. This mosque is being built to change that, insha’Allah.
+              </p>
+
+              <p class="text-muted-foreground pd-text">
+                The video and renders help you visualise the planned structure and setting. Donations support the
+                core build and bring the project closer to completion.
+              </p>
+
+              <p class="text-muted-foreground pd-text">
+                The Prophet ﷺ said: "Whoever builds a mosque for Allah, Allah will build for him a house in Paradise."
+                Reference: Sahih al-Bukhari, Sahih Muslim
+              </p>
+
+              <div class="pd-list">
+                <div class="pd-li">
+                  <span class="pd-dot" aria-hidden="true"></span>
+                  <span class="text-muted-foreground">
+                    Location: Hanifgram (Hanigram), Koshkonokpur, Zakiganj Upazila, Sylhet District, Bangladesh
+                  </span>
+                </div>
+
+                <div class="pd-li">
+                  <span class="pd-dot" aria-hidden="true"></span>
+                  <span class="text-muted-foreground">
+                    Fundraising target: £100,000 (mosque build only)
+                  </span>
+                </div>
+
+                <div class="pd-li">
+                  <span class="pd-dot" aria-hidden="true"></span>
+                  <span class="text-muted-foreground">
+                    Donations cover: core construction materials and build costs
+                  </span>
+                </div>
+
+                <div class="pd-li">
+                  <span class="pd-dot" aria-hidden="true"></span>
+                  <span class="text-muted-foreground">
+                    Future phases: Qur’anic learning and a small library (not part of this fundraiser)
+                  </span>
+                </div>
+              </div>
+
+              <div class="pd-actions">
+                <a class="btn-primary-pill"
+                  href="https://www.justgiving.com/crowdfunding/abdul-hakim-1?utm_medium=CF&utm_source=CL"
+                  target="_blank">
+                  Donate to Mosque
+                  <span class="icon icon-16" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round">
+                      <path d="M5 12h14"></path>
+                      <path d="M13 5l7 7-7 7"></path>
+                    </svg>
+                  </span>
+                </a>
+
+                <a class="btn-secondary-pill" href="#/updates">See Updates</a>
+              </div>
+
+              <p class="pd-note text-muted-foreground">
+                Note: The visuals shown are proposed 3D concepts. Final details may change during execution.
+              </p>
+            </div>
+
+            <!-- Right: Media -->
+            <div class="pd-shell-media">
+              <div class="pd-video">
+                <video class="pd-video-el" controls playsinline preload="metadata" poster="assets/project-4.jpeg">
+                  <source src="assets/hero-video.mp4" type="video/mp4" />
+                </video>
+              </div>
+
+              <div class="pd-thumbs">
+                <button class="pd-thumb" type="button" data-lightbox-src="assets/project-1.jpeg"
+                  data-lightbox-alt="Mosque render: Front View">
+                  <img src="assets/project-1.jpeg" alt="Mosque render: Front View" loading="lazy" />
+                  <span class="pd-thumb-cap">Front View</span>
+                </button>
+
+                <button class="pd-thumb" type="button" data-lightbox-src="assets/project-2.jpeg"
+                  data-lightbox-alt="Mosque render: View From Road">
+                  <img src="assets/project-2.jpeg" alt="Mosque render: View From Road" loading="lazy" />
+                  <span class="pd-thumb-cap">View From Road</span>
+                </button>
+
+                <button class="pd-thumb" type="button" data-lightbox-src="assets/project-3.jpeg"
+                  data-lightbox-alt="Mosque render: front view alternate">
+                  <img src="assets/project-3.jpeg" alt="Mosque render: front view alternate" loading="lazy" />
+                  <span class="pd-thumb-cap">Front view: alt</span>
+                </button>
+
+                <button class="pd-thumb" type="button" data-lightbox-src="assets/project-4.jpeg"
+                  data-lightbox-alt="Mosque render: aerial view">
+                  <img src="assets/project-4.jpeg" alt="Mosque render: aerial view" loading="lazy" />
+                  <span class="pd-thumb-cap">Aerial view</span>
+                </button>
+              </div>
+
+              <p class="pd-media-note text-muted-foreground">Tip: Click any image to view it larger.</p>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- TRUST & TRANSPARENCY -->
+    <section class="section-padding bg-muted tsec" id="transparency">
+      <div class="section-container">
+
+        <div class="tsec-grid">
+          <!-- Left: Image -->
+          <div class="tsec-left reveal" data-delay="0">
+            <div class="tsec-image-wrap shadow-medium">
+              <img src="assets/architectural-mockup-img.png" alt="Daar Al Maqam Mosque construction"
+                class="tsec-image" />
+            </div>
+
+            <div class="mockup-label">Architectural mockup</div>
+
+
+          </div>
+
+          <!-- Right: Content -->
+          <div class="tsec-right reveal" data-delay="180">
+            <p class="tsec-kicker text-primary">TRUST & TRANSPARENCY</p>
+
+            <h2 class="tsec-title">
+              We Handle Your Trust <br />
+              <span class="text-gradient">With Sacred Responsibility</span>
+            </h2>
+
+            <p class="tsec-lead text-muted-foreground">
+              When you give for the sake of Allah, you deserve to know your charity reaches its destination.
+              We have built our foundation on radical transparency because your trust is an amanah: a sacred trust we
+              must honour.
+            </p>
+
+            <blockquote class="tsec-quote">
+              <p class="tsec-quote-text text-muted-foreground">
+                "Indeed, Allah commands you to render trusts to whom they are due."
+              </p>
+              <p class="tsec-quote-ref text-muted-foreground">Quran 4:58</p>
+            </blockquote>
+
+            <!-- Preview list (first 4) -->
+            <div class="tsec-mini-grid">
+              <!-- 1 -->
+              <div class="tsec-mini">
+                <div class="tsec-mini-icon">
+                  <span class="icon icon-20 text-primary" aria-hidden="true">
+                    <!-- Shield -->
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round">
+                      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                    </svg>
+                  </span>
+                </div>
+                <div>
+                  <p class="tsec-mini-title">Full Accountability</p>
+                  <p class="tsec-mini-text text-muted-foreground">
+                    Every pound is tracked and reported with clear breakdowns...
+                  </p>
+                </div>
+              </div>
+
+              <!-- 2 -->
+              <div class="tsec-mini">
+                <div class="tsec-mini-icon">
+                  <span class="icon icon-20 text-primary" aria-hidden="true">
+                    <!-- FileText -->
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round">
+                      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                      <path d="M14 2v6h6"></path>
+                      <path d="M16 13H8"></path>
+                      <path d="M16 17H8"></path>
+                      <path d="M10 9H8"></path>
+                    </svg>
+                  </span>
+                </div>
+                <div>
+                  <p class="tsec-mini-title">Quarterly Reports</p>
+                  <p class="tsec-mini-text text-muted-foreground">
+                    Photos, milestones, and financial statements every 3 months...
+                  </p>
+                </div>
+              </div>
+
+              <!-- 3 -->
+              <div class="tsec-mini">
+                <div class="tsec-mini-icon">
+                  <span class="icon icon-20 text-primary" aria-hidden="true">
+                    <!-- Bell -->
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round">
+                      <path d="M18 8a6 6 0 1 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"></path>
+                      <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+                    </svg>
+                  </span>
+                </div>
+                <div>
+                  <p class="tsec-mini-title">Progress Notifications</p>
+                  <p class="tsec-mini-text text-muted-foreground">
+                    Updates when major milestones are completed...
+                  </p>
+                </div>
+              </div>
+
+              <!-- 4 -->
+              <div class="tsec-mini">
+                <div class="tsec-mini-icon">
+                  <span class="icon icon-20 text-primary" aria-hidden="true">
+                    <!-- Eye -->
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round">
+                      <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"></path>
+                      <circle cx="12" cy="12" r="3"></circle>
+                    </svg>
+                  </span>
+                </div>
+                <div>
+                  <p class="tsec-mini-title">Open Verification</p>
+                  <p class="tsec-mini-text text-muted-foreground">
+                    Site visits, partner contact, or video calls with trustees...
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Full feature grid -->
+        <div class="tsec-cards-grid">
+          <div class="tsec-card reveal" data-delay="0">
+            <div class="tsec-card-icon">
+              <span class="icon icon-24 text-primary" aria-hidden="true">
+                <!-- Shield -->
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+              </span>
+            </div>
+            <h4 class="tsec-card-title">Full Accountability</h4>
+            <p class="tsec-card-text text-muted-foreground">
+              Every pound is tracked and reported. We publish detailed financial breakdowns so you know exactly where
+              your money goes, from construction materials to administrative costs.
+            </p>
+          </div>
+
+          <div class="tsec-card reveal" data-delay="80">
+            <div class="tsec-card-icon">
+              <span class="icon icon-24 text-primary" aria-hidden="true">
+                <!-- FileText -->
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <path d="M14 2v6h6"></path>
+                  <path d="M16 13H8"></path>
+                  <path d="M16 17H8"></path>
+                  <path d="M10 9H8"></path>
+                </svg>
+              </span>
+            </div>
+            <h4 class="tsec-card-title">Quarterly Reports</h4>
+            <p class="tsec-card-text text-muted-foreground">
+              Receive comprehensive updates every three months with photos, financial statements, and progress
+              milestones. Complete transparency from donation to completion.
+            </p>
+          </div>
+
+          <div class="tsec-card reveal" data-delay="160">
+            <div class="tsec-card-icon">
+              <span class="icon icon-24 text-primary" aria-hidden="true">
+                <!-- Bell -->
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M18 8a6 6 0 1 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"></path>
+                  <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+                </svg>
+              </span>
+            </div>
+            <h4 class="tsec-card-title">Progress Notifications</h4>
+            <p class="tsec-card-text text-muted-foreground">
+              Get updates when major milestones are reached. You will see the minaret rise, the dome complete, and the
+              first prayers offered in the space you helped build.
+            </p>
+          </div>
+
+          <div class="tsec-card reveal" data-delay="240">
+            <div class="tsec-card-icon">
+              <span class="icon icon-24 text-primary" aria-hidden="true">
+                <!-- Eye -->
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"></path>
+                  <circle cx="12" cy="12" r="3"></circle>
+                </svg>
+              </span>
+            </div>
+            <h4 class="tsec-card-title">Open Verification</h4>
+            <p class="tsec-card-text text-muted-foreground">
+              Visit the construction site, connect with local partners, or video call with our trustees. We welcome and
+              encourage verification of our work.
+            </p>
+          </div>
+
+          <div class="tsec-card reveal" data-delay="320">
+            <div class="tsec-card-icon">
+              <span class="icon icon-24 text-primary" aria-hidden="true">
+                <!-- Lock -->
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <rect x="3" y="11" width="18" height="11" rx="2"></rect>
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                </svg>
+              </span>
+            </div>
+            <h4 class="tsec-card-title">Secure Donations</h4>
+            <p class="tsec-card-text text-muted-foreground">
+              All online donations are processed through JustGiving with bank level encryption and UK data protection
+              standards. Your information is always safe.
+            </p>
+          </div>
+
+          <div class="tsec-card reveal" data-delay="400">
+            <div class="tsec-card-icon">
+              <span class="icon icon-24 text-primary" aria-hidden="true">
+                <!-- CheckCircle2 -->
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <path d="M22 4 12 14.01l-3-3"></path>
+                </svg>
+              </span>
+            </div>
+            <h4 class="tsec-card-title">UK Registered</h4>
+            <p class="tsec-card-text text-muted-foreground">
+              We operate under UK charity regulations with proper governance, independent audits, and legal
+              accountability. Your trust is protected by law.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ABOUT / BIOGRAPHY + MISSION + VISION -->
+    <section class="section-padding bg-muted about-section" id="about">
+      <div class="section-container">
+
+        <!-- Header -->
+        <div class="about-header reveal" data-delay="0">
+          <p class="about-kicker text-primary">ABOUT US</p>
+          <h2 class="about-title">
+            A Legacy of Knowledge, <br />
+            <span class="text-gradient">Service, and Sacred Trust</span>
+          </h2>
+          <p class="about-sub text-muted-foreground">
+            The Munshi Abdur Rahman Foundation exists to honour a life devoted to faith, education, justice, and
+            service.
+            Our work continues that mission through community worship, learning, and humanitarian support.
+          </p>
+        </div>
+
+        <div class="about-grid">
+
+          <!-- Biography Card -->
+          <article class="about-card reveal" data-delay="120">
+            <div class="about-card-top">
+              <div class="trust-badge w-fit">
+                <span class="icon icon-16" aria-hidden="true">
+                  <!-- BookOpen (lucide style) -->
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M2 4v16"></path>
+                    <path d="M22 4v16"></path>
+                    <path d="M4 6h7a3 3 0 0 1 3 3v13"></path>
+                    <path d="M20 6h-7a3 3 0 0 0-3 3"></path>
+                  </svg>
+                </span>
+                Biography
+              </div>
+
+              <div class="about-years text-muted-foreground">
+                1870:1930
+              </div>
+            </div>
+
+            <h3 class="about-card-title">Munshi Abdur Rahman (رَحِمَهُ ٱللَّٰهُ)</h3>
+            <p class="about-text text-muted-foreground">
+              Munshi Abdur Rahman (رَحِمَهُ ٱللَّٰهُ) was a distinguished Islamic scholar, educator, and community
+              reformer
+              whose life
+              was devoted to humanity, education, justice, and moral leadership. He was revered across the northeastern
+              region
+              of Bengal, especially in Zakiganj Upazila of Sylhet District, and was respectfully known as “Munshi”:
+              a title associated with deep scholarship, linguistic mastery, and ethical integrity.
+            </p>
+
+            <p class="about-text text-muted-foreground">
+              He served as a lifelong Mu’allim, guiding generations in Qur’an, Hadith, Fiqh, Arabic language, and moral
+              conduct.
+              His influence extended beyond religious teaching into the strengthening of justice, social harmony, and
+              care for
+              those in need. From Zakiganj on the north bank of the Kushiyara River, his students went on to become
+              scholars,
+              teachers, and community leaders.
+            </p>
+
+            <p class="about-text text-muted-foreground">
+              Among his notable students was Furkan Ali Munshi, and he was also recognised by the world renowned scholar
+              Allama Abdul Latif Choudhury Fultali (رَحِمَهُ ٱللَّٰهُ), who acknowledged him by the honourable title of
+              Munshi:
+              recognition reserved for scholars of exceptional calibre.
+            </p>
+
+            <div class="about-divider"></div>
+
+            <div class="about-two-col">
+              <div>
+                <p class="about-mini-title">His sons (all scholars and educators):</p>
+                <ul class="about-list text-muted-foreground">
+                  <li>Late Qari Sazzad Ali</li>
+                  <li>Late Qari Mohammed Abdul Jabbar</li>
+                  <li>Late Hafiz Abdus Sattar</li>
+                  <li>Late Qari Abdul Bari</li>
+                  <li>Late Maulana Hussain Ahmed</li>
+                  <li>Late Maulana Mohammed Abdul Jalil</li>
+                </ul>
+              </div>
+
+              <div>
+                <p class="about-mini-title">Scholarly lineage (grandsons):</p>
+                <ul class="about-list text-muted-foreground">
+                  <li>Late Maulana Mohammed Najmul Islam: Muhaddith, Subhanighat Madrasa</li>
+                  <li>Maulana Abdus Salam: Principal, Gazir Mukam Madrasa</li>
+                  <li>Oddhapok Maulana Hafiz Abul Kalam: Associate Professor, Badeshor Alia Madrasa</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="about-quote">
+              <p class="about-quote-text text-muted-foreground">
+                He passed away having spent his final breath in the service of faith, education, and humanity, leaving a
+                legacy
+                of righteousness, knowledge, and compassion that continues to illuminate communities today.
+              </p>
+            </div>
+          </article>
+
+          <!-- Right Column -->
+          <div class="about-right">
+
+            <!-- Foundation Card -->
+            <article class="about-card reveal" data-delay="180">
+              <div class="trust-badge w-fit">
+                <span class="icon icon-16" aria-hidden="true">
+                  <!-- Shield -->
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  </svg>
+                </span>
+                Serving for Humanity
+              </div>
+
+              <h3 class="about-card-title">Munshi Abdur Rahman Foundation</h3>
+              <p class="about-text text-muted-foreground">
+                The Munshi Abdur Rahman Foundation is a charitable organisation established to honour and continue the
+                lifelong
+                mission of Munshi Abdur Rahman (رَحِمَهُ ٱللَّٰهُ). We serve communities through religious education,
+                social
+                welfare,
+                community development, and humanitarian support, with special focus on underprivileged and vulnerable
+                populations.
+              </p>
+            </article>
+
+            <!-- Vision + Mission -->
+            <div class="about-split">
+
+              <article class="about-card reveal" data-delay="240">
+                <div class="trust-badge w-fit">
+                  <span class="icon icon-16" aria-hidden="true">
+                    <!-- Target -->
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <circle cx="12" cy="12" r="6"></circle>
+                      <circle cx="12" cy="12" r="2"></circle>
+                    </svg>
+                  </span>
+                  Vision
+                </div>
+
+                <h4 class="about-small-title">A compassionate, educated, and just society</h4>
+                <p class="about-text text-muted-foreground">
+                  To build a compassionate, educated, and just society inspired by Islamic values, where knowledge,
+                  faith, and
+                  humanity serve as pillars of communal development.
+                </p>
+              </article>
+
+              <article class="about-card reveal" data-delay="300">
+                <div class="trust-badge w-fit">
+                  <span class="icon icon-16" aria-hidden="true">
+                    <!-- CheckCircle -->
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round">
+                      <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                      <path d="M22 4 12 14.01l-3-3"></path>
+                    </svg>
+                  </span>
+                  Mission
+                </div>
+
+                <h4 class="about-small-title">How we serve</h4>
+                <ul class="about-list text-muted-foreground">
+                  <li>Promote Islamic education and moral development</li>
+                  <li>Provide community worship and learning facilities</li>
+                  <li>Support orphans and vulnerable individuals</li>
+                  <li>Preserve knowledge through libraries and institutions</li>
+                  <li>Serve humanity without discrimination</li>
+                </ul>
+              </article>
+
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS / SOCIAL PROOF -->
+    <section class="section-padding bg-muted social-proof" id="testimonials">
+      <div class="section-container">
+
+        <!-- Header -->
+        <div class="sp-header reveal" data-delay="0">
+          <p class="sp-kicker text-primary">TRUSTED BY HUNDREDS</p>
+          <h2 class="sp-title">What Our Donors Say</h2>
+          <p class="sp-sub text-muted-foreground">
+            Join over 300 generous donors who have already contributed to this blessed project.
+            Here is what they say about their experience with us.
+          </p>
+        </div>
+
+        <!-- Testimonials Grid -->
+        <div class="sp-grid">
+          <!-- Testimonial 1 -->
+          <article class="sp-card reveal" data-delay="120">
+            <div class="sp-quote-badge" aria-hidden="true">
+              <!-- Quote icon -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M21 12a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4h2"></path>
+                <path d="M21 12V8a4 4 0 0 0-4-4h-2"></path>
+              </svg>
+            </div>
+
+            <div class="sp-stars" aria-label="5 star rating">
+              <!-- Star x5 -->
+              <span class="sp-star" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2l2.9 6.3 6.9.6-5.2 4.5 1.6 6.7L12 16.9 5.8 20.1l1.6-6.7L2.2 8.9l6.9-.6L12 2z" />
+                </svg>
+              </span>
+              <span class="sp-star" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2l2.9 6.3 6.9.6-5.2 4.5 1.6 6.7L12 16.9 5.8 20.1l1.6-6.7L2.2 8.9l6.9-.6L12 2z" />
+                </svg></span>
+              <span class="sp-star" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2l2.9 6.3 6.9.6-5.2 4.5 1.6 6.7L12 16.9 5.8 20.1l1.6-6.7L2.2 8.9l6.9-.6L12 2z" />
+                </svg></span>
+              <span class="sp-star" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2l2.9 6.3 6.9.6-5.2 4.5 1.6 6.7L12 16.9 5.8 20.1l1.6-6.7L2.2 8.9l6.9-.6L12 2z" />
+                </svg></span>
+              <span class="sp-star" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2l2.9 6.3 6.9.6-5.2 4.5 1.6 6.7L12 16.9 5.8 20.1l1.6-6.7L2.2 8.9l6.9-.6L12 2z" />
+                </svg></span>
+            </div>
+
+            <p class="sp-quote">
+              "I've donated to many charities over the years, but the transparency and sincerity of the Munshi Abdur
+              Rahim Foundation is unmatched.
+              Seeing the construction updates and knowing exactly where my money goes gives me complete peace of mind.
+              This is true Sadaqah Jariyah."
+            </p>
+
+            <div class="sp-author">
+              <!-- Optional image: replace src if you have it -->
+              <img class="sp-avatar" src="assets/sponsor-1.jpg" alt="Brother Ahmed Rahman" />
+              <div>
+                <p class="sp-name">Brother Ahmed Rahman</p>
+                <p class="sp-loc text-muted-foreground">Birmingham, UK</p>
+              </div>
+            </div>
+
+            <div class="sp-amount">
+              <span class="trust-badge text-xs">Donated £500</span>
+            </div>
+          </article>
+
+          <!-- Testimonial 2 -->
+          <article class="sp-card reveal" data-delay="200">
+            <div class="sp-quote-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M21 12a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4h2"></path>
+                <path d="M21 12V8a4 4 0 0 0-4-4h-2"></path>
+              </svg>
+            </div>
+
+            <div class="sp-stars" aria-label="5 star rating">
+              <span class="sp-star" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2l2.9 6.3 6.9.6-5.2 4.5 1.6 6.7L12 16.9 5.8 20.1l1.6-6.7L2.2 8.9l6.9-.6L12 2z" />
+                </svg></span>
+              <span class="sp-star" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2l2.9 6.3 6.9.6-5.2 4.5 1.6 6.7L12 16.9 5.8 20.1l1.6-6.7L2.2 8.9l6.9-.6L12 2z" />
+                </svg></span>
+              <span class="sp-star" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2l2.9 6.3 6.9.6-5.2 4.5 1.6 6.7L12 16.9 5.8 20.1l1.6-6.7L2.2 8.9l6.9-.6L12 2z" />
+                </svg></span>
+              <span class="sp-star" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2l2.9 6.3 6.9.6-5.2 4.5 1.6 6.7L12 16.9 5.8 20.1l1.6-6.7L2.2 8.9l6.9-.6L12 2z" />
+                </svg></span>
+              <span class="sp-star" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2l2.9 6.3 6.9.6-5.2 4.5 1.6 6.7L12 16.9 5.8 20.1l1.6-6.7L2.2 8.9l6.9-.6L12 2z" />
+                </svg></span>
+            </div>
+
+            <p class="sp-quote">
+              "As a mother, I wanted to leave something meaningful for my children's akhirah.
+              Contributing to the mosque and orphan shelter means my family will continue earning reward long after
+              we're gone.
+              The foundation made the process so simple and trustworthy."
+            </p>
+
+            <div class="sp-author">
+              <img class="sp-avatar" src="assets/sponsor-3.jpg" alt="Sister Fatima Hassan" />
+              <div>
+                <p class="sp-name">Sister Fatima Hassan</p>
+                <p class="sp-loc text-muted-foreground">London, UK</p>
+              </div>
+            </div>
+
+            <div class="sp-amount">
+              <span class="trust-badge text-xs">Donated £1,000</span>
+            </div>
+          </article>
+
+          <!-- Testimonial 3 -->
+          <article class="sp-card reveal" data-delay="280">
+            <div class="sp-quote-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M21 12a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4h2"></path>
+                <path d="M21 12V8a4 4 0 0 0-4-4h-2"></path>
+              </svg>
+            </div>
+
+            <div class="sp-stars" aria-label="5 star rating">
+              <span class="sp-star" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2l2.9 6.3 6.9.6-5.2 4.5 1.6 6.7L12 16.9 5.8 20.1l1.6-6.7L2.2 8.9l6.9-.6L12 2z" />
+                </svg></span>
+              <span class="sp-star" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2l2.9 6.3 6.9.6-5.2 4.5 1.6 6.7L12 16.9 5.8 20.1l1.6-6.7L2.2 8.9l6.9-.6L12 2z" />
+                </svg></span>
+              <span class="sp-star" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2l2.9 6.3 6.9.6-5.2 4.5 1.6 6.7L12 16.9 5.8 20.1l1.6-6.7L2.2 8.9l6.9-.6L12 2z" />
+                </svg></span>
+              <span class="sp-star" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2l2.9 6.3 6.9.6-5.2 4.5 1.6 6.7L12 16.9 5.8 20.1l1.6-6.7L2.2 8.9l6.9-.6L12 2z" />
+                </svg></span>
+              <span class="sp-star" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2l2.9 6.3 6.9.6-5.2 4.5 1.6 6.7L12 16.9 5.8 20.1l1.6-6.7L2.2 8.9l6.9-.6L12 2z" />
+                </svg></span>
+            </div>
+
+            <p class="sp-quote">
+              "I was skeptical at first, there are so many charities out there.
+              But after speaking with the trustees and seeing their detailed reports, I knew this was genuine.
+              I've now set up a monthly donation because I believe in what they're building."
+            </p>
+
+            <div class="sp-author">
+              <img class="sp-avatar" src="assets/sponsor-2.jpg" alt="Brother Yusuf Ali" />
+              <div>
+                <p class="sp-name">Brother Yusuf Ali</p>
+                <p class="sp-loc text-muted-foreground">Manchester, UK</p>
+              </div>
+            </div>
+
+            <div class="sp-amount">
+              <span class="trust-badge text-xs">Donated £100/month</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Recent Donors Wall (static) -->
+        <!-- <div class="sp-donors reveal" data-delay="360">
+          <div class="sp-donors-top">
+            <div>
+              <h3 class="sp-donors-title">Recent Donations</h3>
+              <p class="text-muted-foreground">Updated manually</p>
+            </div>
+            <a class="btn-secondary-pill" href="#/donate">Donate Now</a>
+          </div>
+
+          <div class="sp-donors-grid">
+            <div class="sp-donor">
+              <div class="sp-donor-left">
+                <div class="sp-initial">A</div>
+                <div>
+                  <p class="sp-donor-name">Anonymous</p>
+                  <p class="sp-donor-time text-muted-foreground">2 hours ago</p>
+                </div>
+              </div>
+              <p class="sp-donor-amt">£250</p>
+            </div>
+
+            <div class="sp-donor">
+              <div class="sp-donor-left">
+                <div class="sp-initial">M</div>
+                <div>
+                  <p class="sp-donor-name">Mohammed K.</p>
+                  <p class="sp-donor-time text-muted-foreground">5 hours ago</p>
+                </div>
+              </div>
+              <p class="sp-donor-amt">£100</p>
+            </div>
+
+            <div class="sp-donor">
+              <div class="sp-donor-left">
+                <div class="sp-initial">A</div>
+                <div>
+                  <p class="sp-donor-name">Aisha M.</p>
+                  <p class="sp-donor-time text-muted-foreground">8 hours ago</p>
+                </div>
+              </div>
+              <p class="sp-donor-amt">£50</p>
+            </div>
+
+            <div class="sp-donor">
+              <div class="sp-donor-left">
+                <div class="sp-initial">I</div>
+                <div>
+                  <p class="sp-donor-name">Ibrahim S.</p>
+                  <p class="sp-donor-time text-muted-foreground">1 day ago</p>
+                </div>
+              </div>
+              <p class="sp-donor-amt">£500</p>
+            </div>
+
+            <div class="sp-donor">
+              <div class="sp-donor-left">
+                <div class="sp-initial">K</div>
+                <div>
+                  <p class="sp-donor-name">Khadijah R.</p>
+                  <p class="sp-donor-time text-muted-foreground">1 day ago</p>
+                </div>
+              </div>
+              <p class="sp-donor-amt">£75</p>
+            </div>
+
+            <div class="sp-donor">
+              <div class="sp-donor-left">
+                <div class="sp-initial">A</div>
+                <div>
+                  <p class="sp-donor-name">Anonymous</p>
+                  <p class="sp-donor-time text-muted-foreground">2 days ago</p>
+                </div>
+              </div>
+              <p class="sp-donor-amt">£1,000</p>
+            </div>
+          </div>
+        </div> -->
+
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section-padding faq" id="faq">
+      <div class="section-container">
+        <div class="faq-grid">
+          <!-- Left column -->
+          <div class="faq-left reveal" data-delay="0">
+            <p class="faq-kicker text-primary">FREQUENTLY ASKED QUESTIONS</p>
+
+            <h2 class="faq-title">
+              Questions About <br />
+              <span class="text-gradient">Giving With Confidence</span>
+            </h2>
+
+            <p class="faq-lead text-muted-foreground">
+              We understand that when it comes to charity, trust is everything. Here are answers to the questions we
+              hear
+              most often from donors like you.
+            </p>
+
+            <p class="faq-lead text-muted-foreground">
+              Can’t find what you’re looking for? Our team is happy to speak with you directly.
+            </p>
+
+            <a class="btn-primary-pill" href="mailto:info@abdurrahimfoundation.org">Contact Us</a>
+          </div>
+
+          <!-- Right column -->
+          <div class="faq-right reveal" data-delay="140" data-faq>
+            <!-- Item 1 (open by default) -->
+            <div class="faq-item is-open">
+              <button class="faq-q" type="button" aria-expanded="true" aria-controls="faq-a-1" id="faq-q-1">
+                <span class="faq-q-text">What is Sadaqah Jariyah and why is building a mosque one of the best
+                  forms?</span>
+
+                <span class="faq-icon">
+                  <span class="faq-icon-circle" aria-hidden="true">
+                    <!-- plus -->
+                    <svg class="faq-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round">
+                      <path d="M12 5v14"></path>
+                      <path d="M5 12h14"></path>
+                    </svg>
+                    <!-- minus -->
+                    <svg class="faq-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round">
+                      <path d="M5 12h14"></path>
+                    </svg>
+                  </span>
+                </span>
+              </button>
+
+              <div class="faq-a" id="faq-a-1" role="region" aria-labelledby="faq-q-1">
+                <p class="faq-a-text text-muted-foreground">
+                  Sadaqah Jariyah means “ongoing charity”, a gift that continues to benefit others and earn you reward
+                  even
+                  after you have passed. The Prophet ﷺ mentioned three things whose reward continues after death:
+                  ongoing
+                  charity, beneficial knowledge, and a righteous child who prays for you. Building a mosque is among the
+                  greatest forms because every prayer performed within its walls, every lesson taught, and every moment
+                  of
+                  peace someone finds there can earn reward for those who contributed.
+                </p>
+              </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="faq-item">
+              <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a-2" id="faq-q-2">
+                <span class="faq-q-text">How do I know my donation will actually reach the project?</span>
+                <span class="faq-icon">
+                  <span class="faq-icon-circle" aria-hidden="true">
+                    <svg class="faq-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round">
+                      <path d="M12 5v14"></path>
+                      <path d="M5 12h14"></path>
+                    </svg>
+                    <svg class="faq-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round">
+                      <path d="M5 12h14"></path>
+                    </svg>
+                  </span>
+                </span>
+              </button>
+
+              <div class="faq-a" id="faq-a-2" role="region" aria-labelledby="faq-q-2">
+                <p class="faq-a-text text-muted-foreground">
+                  Transparency is our foundation. We publish quarterly updates showing how funds are used, along with
+                  photos
+                  and progress milestones. We also welcome verification: site visits where possible, connecting with
+                  local
+                  partners, or speaking directly with trustees.
+                </p>
+              </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="faq-item">
+              <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a-3" id="faq-q-3">
+                <span class="faq-q-text">Is my donation eligible for Zakat?</span>
+                <span class="faq-icon">
+                  <span class="faq-icon-circle" aria-hidden="true">
+                    <svg class="faq-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round">
+                      <path d="M12 5v14"></path>
+                      <path d="M5 12h14"></path>
+                    </svg>
+                    <svg class="faq-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round">
+                      <path d="M5 12h14"></path>
+                    </svg>
+                  </span>
+                </span>
+              </button>
+
+              <div class="faq-a" id="faq-a-3" role="region" aria-labelledby="faq-q-3">
+                <p class="faq-a-text text-muted-foreground">
+                  Different projects have different eligibility. Our Orphan Shelter is Zakat eligible as it supports
+                  those
+                  in need. Mosque construction is typically considered Sadaqah. If you want, you can label your donation
+                  as
+                  Zakat or Sadaqah, and we will direct it accordingly.
+                </p>
+              </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="faq-item">
+              <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a-4" id="faq-q-4">
+                <span class="faq-q-text">Can I donate on behalf of a deceased loved one?</span>
+                <span class="faq-icon">
+                  <span class="faq-icon-circle" aria-hidden="true">
+                    <svg class="faq-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round">
+                      <path d="M12 5v14"></path>
+                      <path d="M5 12h14"></path>
+                    </svg>
+                    <svg class="faq-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round">
+                      <path d="M5 12h14"></path>
+                    </svg>
+                  </span>
+                </span>
+              </button>
+
+              <div class="faq-a" id="faq-a-4" role="region" aria-labelledby="faq-q-4">
+                <p class="faq-a-text text-muted-foreground">
+                  Yes. Sadaqah Jariyah on behalf of deceased relatives is a beautiful way to continue benefiting them.
+                  You
+                  can donate with the intention for a loved one, and we can make dua for them.
+                </p>
+              </div>
+            </div>
+
+            <!-- Item 5 -->
+            <div class="faq-item">
+              <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a-5" id="faq-q-5">
+                <span class="faq-q-text">What payment methods do you accept?</span>
+                <span class="faq-icon">
+                  <span class="faq-icon-circle" aria-hidden="true">
+                    <svg class="faq-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round">
+                      <path d="M12 5v14"></path>
+                      <path d="M5 12h14"></path>
+                    </svg>
+                    <svg class="faq-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round">
+                      <path d="M5 12h14"></path>
+                    </svg>
+                  </span>
+                </span>
+              </button>
+
+              <div class="faq-a" id="faq-a-5" role="region" aria-labelledby="faq-q-5">
+                <p class="faq-a-text text-muted-foreground">
+                  Donations can be made through JustGiving and via bank transfer. For standing orders or larger
+                  donations,
+                  please contact our team.
+                </p>
+              </div>
+            </div>
+
+            <!-- Item 6 -->
+            <div class="faq-item">
+              <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a-6" id="faq-q-6">
+                <span class="faq-q-text">How can I stay updated on the project’s progress?</span>
+                <span class="faq-icon">
+                  <span class="faq-icon-circle" aria-hidden="true">
+                    <svg class="faq-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round">
+                      <path d="M12 5v14"></path>
+                      <path d="M5 12h14"></path>
+                    </svg>
+                    <svg class="faq-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round">
+                      <path d="M5 12h14"></path>
+                    </svg>
+                  </span>
+                </span>
+              </button>
+
+              <div class="faq-a" id="faq-a-6" role="region" aria-labelledby="faq-q-6">
+                <p class="faq-a-text text-muted-foreground">
+                  Check the Updates page for photos, videos, and milestones. You can also subscribe for periodic
+                  updates.
+                  Major milestones will be shared publicly as they happen.
+                </p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <!-- Decorative Pattern -->
+      <div class="footer-pattern" aria-hidden="true"></div>
+
+      <div class="section-container footer-inner">
+        <div class="footer-grid">
+          <!-- Brand -->
+          <div class="footer-col reveal" data-delay="0">
+            <a class="footer-logo" href="#/">
+              <div class="footer-logo-mark" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" class="footer-logo-icon" stroke="currentColor" stroke-width="2">
+                  <path d="M12 3L4 9v12h16V9l-8-6z"></path>
+                  <path d="M12 3v6"></path>
+                  <path d="M9 21v-6h6v6"></path>
+                </svg>
+              </div>
+              <div>
+                <p class="footer-brand-title">Munshi Abdur Rahim</p>
+                <p class="footer-brand-sub">Foundation</p>
+              </div>
+            </a>
+
+            <p class="footer-desc">
+              Building places of worship, knowledge, and care for communities in need.
+              A UK based Islamic charity dedicated to creating lasting impact.
+            </p>
+
+            <div class="footer-tag">
+              <span class="icon icon-16 text-primary" aria-hidden="true">
+                <!-- Heart -->
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path
+                    d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z">
+                  </path>
+                </svg>
+              </span>
+              <span class="footer-tag-text">Sadaqah Jariyah</span>
+            </div>
+          </div>
+
+          <!-- Projects -->
+          <div class="footer-col reveal" data-delay="80">
+            <h4 class="footer-h">Projects</h4>
+            <ul class="footer-links">
+              <li><a href="#/mosque">Daar Al Maqam Jame Mosque</a></li>
+              <li><a href="#/library">Community Library</a></li>
+              <li><a href="#/orphan-shelter">Orphan Shelter</a></li>
+              <li><a href="#/updates">Project Updates</a></li>
+              <li><a href="https://www.justgiving.com/crowdfunding/abdul-hakim-1?utm_medium=CF&utm_source=CL"
+                  target="_blank">Donate Now</a></li>
+            </ul>
+          </div>
+
+          <!-- Contact -->
+          <div class="footer-col reveal" data-delay="160">
+            <h4 class="footer-h" id="contact-footer">Contact</h4>
+
+            <ul class="footer-contact">
+              <li>
+                <span class="icon icon-16 text-primary" aria-hidden="true">
+                  <!-- Phone -->
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.12.86.33 1.7.62 2.5a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.58-1.14a2 2 0 0 1 2.11-.45c.8.29 1.64.5 2.5.62A2 2 0 0 1 22 16.92z">
+                    </path>
+                  </svg>
+                </span>
+                <a href="tel:+447529699724">+44 7529 699724</a>
+              </li>
+
+              <li>
+                <span class="icon icon-16 text-primary" aria-hidden="true">
+                  <!-- Phone -->
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.12.86.33 1.7.62 2.5a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.58-1.14a2 2 0 0 1 2.11-.45c.8.29 1.64.5 2.5.62A2 2 0 0 1 22 16.92z">
+                    </path>
+                  </svg>
+                </span>
+                <a href="tel:+447476904041">+44 7476 904041 (Monjur Ahmed)</a>
+              </li>
+
+              <li>
+                <span class="icon icon-16 text-primary" aria-hidden="true">
+                  <!-- Mail -->
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M4 4h16v16H4z"></path>
+                    <path d="m22 6-10 7L2 6"></path>
+                  </svg>
+                </span>
+                <div class="footer-contact-col">
+                  <a href="mailto:info@abdurrahimfoundation.org">info@abdurrahimfoundation.org</a>
+                  <a href="mailto:donations@abdurrahimfoundation.org">donations@abdurrahimfoundation.org</a>
+                </div>
+              </li>
+
+              <li>
+                <span class="icon icon-16 text-primary" aria-hidden="true">
+                  <!-- MapPin -->
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </span>
+                <span class="footer-address">
+                  125 Whitechapel Road<br />
+                  London, E1 1DT<br />
+                  United Kingdom
+                </span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Bank -->
+          <div class="footer-col reveal" data-delay="240">
+            <h4 class="footer-h">Bank Transfer</h4>
+
+            <div class="footer-bank">
+              <p><span class="footer-muted">Bank:</span> Barclays Bank UK</p>
+              <p><span class="footer-muted">Account:</span> Munshi Abdur Rahim Foundation</p>
+              <p><span class="footer-muted">Sort Code:</span> 20-32-55</p>
+              <p><span class="footer-muted">Account No:</span> 83927461</p>
+              <p class="footer-bank-note">Please include your name as reference</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom bar -->
+        <div class="footer-bottom reveal" data-delay="320">
+          <p class="footer-copy">
+            © <span id="footerYear"></span> Munshi Abdur Rahim Foundation. All rights reserved.
+          </p>
+
+          <div class="footer-bottom-links">
+            <a href="https://www.justgiving.com" target="_blank" rel="noopener noreferrer">
+              Donate via JustGiving
+              <span class="icon icon-16" aria-hidden="true">
+                <!-- External link -->
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M14 3h7v7"></path>
+                  <path d="M10 14 21 3"></path>
+                  <path d="M21 14v7H3V3h7"></path>
+                </svg>
+              </span>
+            </a>
+            <a href="#/about">About Us</a>
+            <a href="#/contact">Contact</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll to top -->
+      <button id="scrollTopBtn" class="scroll-top-btn" type="button" aria-label="Scroll to top">
+        <span class="icon icon-20" aria-hidden="true">
+          <!-- ArrowUp -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round">
+            <path d="M12 19V5"></path>
+            <path d="m5 12 7-7 7 7"></path>
+          </svg>
+        </span>
+      </button>
+    </footer>
+
+  </div>
+
+  <!-- Project Details Lightbox -->
+  <div class="pd-lightbox" id="pdLightbox" aria-hidden="true">
+    <div class="pd-lightbox-backdrop" data-pd-close></div>
+
+    <div class="pd-lightbox-panel" role="dialog" aria-modal="true" aria-label="Project image">
+      <button class="pd-lightbox-close" type="button" data-pd-close aria-label="Close image">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18"></path>
+          <path d="M6 6 18 18"></path>
+        </svg>
+      </button>
+
+      <img class="pd-lightbox-img" alt="" />
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
